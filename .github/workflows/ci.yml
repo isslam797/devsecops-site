@@ -41,6 +41,7 @@ jobs:
 
   # ---------------------------------------------------------------
   # 2. Build Maven + tests + SonarCloud (TP1 + TP3)
+  # 2. Build Maven + tests + SonarCloud (TP1 + TP3)
   # ---------------------------------------------------------------
   build-and-sonar:
     name: Build, tests et SonarCloud
