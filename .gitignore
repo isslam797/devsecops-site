@@ -1,0 +1,8 @@
+target/
+.idea/
+.vscode/
+*.iml
+*.log
+# Ne jamais versionner les mots de passe
+.env
+monitoring/.env

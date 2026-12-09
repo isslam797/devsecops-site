@@ -1,0 +1,9 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'democyber'
+    metrics_path: '/actuator/prometheus'
+    static_configs:
+      # Port de management interne (non publié à l'extérieur)
+      - targets: ['app:8081']

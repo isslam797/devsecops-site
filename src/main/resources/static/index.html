@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet DevSecOps</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Projet DevSecOps</h1>
+        <p class="sous-titre">Un site simple, livré par un pipeline sécurisé</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Le projet</h2>
+            <p>
+                Ce site statique est construit avec Maven, emballé dans une image Docker,
+                puis publié automatiquement sur Docker Hub grâce à GitHub Actions.
+            </p>
+            <p>
+                La sécurité est vérifiée à chaque modification du code, avant toute mise en ligne.
+            </p>
+        </section>
+
+        <section>
+            <h2>Les contrôles de sécurité</h2>
+            <ul>
+                <li><strong>Gitleaks</strong> : aucun secret (mot de passe, jeton) dans le code.</li>
+                <li><strong>SonarCloud</strong> : qualité et sécurité du code source.</li>
+                <li><strong>Trivy</strong> : aucune vulnérabilité critique dans l'image Docker.</li>
+                <li><strong>Prometheus &amp; Grafana</strong> : supervision de l'application.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>5ème Cybersecurity &mdash; EPI Digital School</p>
+    </footer>
+</body>
+</html>
