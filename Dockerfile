@@ -7,7 +7,7 @@ COPY src ./src
 RUN mvn -B -q package -DskipTests
 
 # ---------- Étape 2 : image finale (légère, sans Maven ni code source) ----------
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 WORKDIR /app
 
 # Mise à jour des paquets du système (corrige les CVE connues de l'image de base)
